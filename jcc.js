@@ -111,7 +111,7 @@ $("#form").onsubmit = async e => {
     $("#thanks").textContent = "Thank you. Your message has been received and we will reply soon.";
     e.target.reset();
   } catch (err) {
-    $("#thanks").textContent = "Sorry, we could not send your message. Please try again.";
+  $("#thanks").textContent = "Online messaging is being connected and will be live very soon. Please call or visit us in the meantime.";
   }
   $("#thanks").hidden = false;
   btn.disabled = false;
