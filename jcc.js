@@ -102,7 +102,7 @@ $("#form").onsubmit = async e => {
   const btn = e.target.querySelector("button");
   btn.disabled = true;
   try {
-    const r = await fetch("http://127.0.0.1:8000/api/contact/", {
+    const r = await fetch("https://ghccweb.pythonanywhere.com/api/contact/" , {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ name, email, message })
@@ -111,7 +111,7 @@ $("#form").onsubmit = async e => {
     $("#thanks").textContent = "Thank you. Your message has been received and we will reply soon.";
     e.target.reset();
   } catch (err) {
-  $("#thanks").textContent = "Online messaging is being connected and will be live very soon. Please call or visit us in the meantime.";
+  $("#thanks").textContent = "Sorry, we could not send your message. Please try again.";
   }
   $("#thanks").hidden = false;
   btn.disabled = false;
