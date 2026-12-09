@@ -127,3 +127,10 @@ footer{background:var(--mist);border-top:1px solid var(--line);margin-top:2rem}
 #lb-prev:hover,#lb-next:hover{background:var(--sage)}
 #lb-cap{color:#fff;text-align:center;margin:0}
 @media(max-width:600px){#lb-stage{flex-wrap:wrap;justify-content:center}#lb-stage #lb-box{order:-1;flex-basis:100%}}
+
+
+
+
+
+#home{overflow-x:clip}
+html{overscroll-behavior-y:none}
