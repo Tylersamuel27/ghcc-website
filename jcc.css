@@ -137,3 +137,6 @@ html{overscroll-behavior-y:none}
 
 
 .pastor>img{transform:translateZ(0);will-change:transform;backface-visibility:hidden}
+
+
+.pastor>img{height:auto;aspect-ratio:4/5}
