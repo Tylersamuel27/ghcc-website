@@ -134,3 +134,6 @@ footer{background:var(--mist);border-top:1px solid var(--line);margin-top:2rem}
 
 #home{overflow-x:clip}
 html{overscroll-behavior-y:none}
+
+
+.pastor>img{transform:translateZ(0);will-change:transform;backface-visibility:hidden}
